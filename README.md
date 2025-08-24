@@ -45,4 +45,4 @@ The project is structured around a single Python script. It demonstrates practic
 - `requests` for API requests.
 - `datetime` for date parsing and formatting.
 
-#### If you get an error while running the code, it means the API key has expired. To fix this, go to <https://developer.accuweather.com/> and get a new key. Replace the `apikey` in the code with a new key. 
+If you get an error while running the code, it means the API key has expired. To fix this, go to <https://developer.accuweather.com/> and get a new key. Replace the `apikey` in the code with a new key. 
