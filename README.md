@@ -1,5 +1,3 @@
-# Weather App
-
 #### Video Demo: <https://youtu.be/EWfk5UwVabo>
 
 #### Description
