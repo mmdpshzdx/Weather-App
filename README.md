@@ -1,5 +1,3 @@
-#### Video Demo: <https://youtu.be/EWfk5UwVabo>
-
 #### Description
 The Weather App is a Python command-line tool that fetches weather forecasts from AccuWeather for a user-specified location. Users can view either **today's forecast** or a **five-day forecast**. The program displays minimum and maximum temperatures and allows users to choose whether to see temperatures in **Fahrenheit or Celsius**. Each day in the five-day forecast also shows the **weekday** for easier readability. Additionally, the program displays an **emoji representing the average temperature**, making the forecast visually engaging.
 
